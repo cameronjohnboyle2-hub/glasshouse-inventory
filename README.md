@@ -1,5 +1,11 @@
 # Glasshouse
 
+## New collaborators and coding agents
+
+Start with **[the collaborator handoff](docs/START_HERE.md)**. It includes a ready-to-paste prompt for your coding agent and explains how to accept repository access.
+
+Agents should read **[AGENTS.md](AGENTS.md)** before editing. The next feature is shared staff inventory through Supabase; follow **[the Supabase setup and connection guide](docs/SUPABASE_SETUP.md)** for greenhouse-owned account setup, authentication, database permissions, implementation steps and acceptance tests. These are instructions for the next implementation: Supabase is not connected yet.
+
 ## Open the app
 
 **Live app: https://cameronjohnboyle2-hub.github.io/glasshouse-inventory/**
